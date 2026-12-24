@@ -1,6 +1,7 @@
 > **Content Intelligence** is a Drupal module by [DXPR](https://dxpr.com) that
-> provides CLI and API access to Drupal entity data, making site content available
-> to AI coding assistants and automation pipelines. By [DXPR](https://dxpr.com).
+> provides CLI and API access to Drupal entity data, making site content
+> available to AI coding assistants and automation pipelines.
+> By [DXPR](https://dxpr.com).
 >
 > [Getting Started](https://dxpr.com/c/marketing-cms) |
 > [Pricing](https://dxpr.com/pricing) |
