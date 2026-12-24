@@ -6,7 +6,7 @@ namespace Drupal\content_intel\Drush\Commands;
 
 use Drupal\content_intel\Command\ContentIntelTypesCommand as BaseCommand;
 use Drupal\content_intel\Drush\DrushFormatterTrait;
-use Drush\Commands\AutowireTrait;
+use Drupal\Core\DependencyInjection\AutowireTrait;
 use Symfony\Component\Console\Attribute\AsCommand;
 
 /**
