@@ -34,8 +34,6 @@ parameters:
         - '#Unsafe usage of new static\(\)#'
         # Ignore boolean narrowing warnings
         - '#Left side of && is always true#'
-        # Ignore nullsafe on non-nullable (defensive coding)
-        - '#Using nullsafe method call on non-nullable type#'
 EOF
 
 mkdir -p web/modules/contrib/

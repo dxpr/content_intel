@@ -1,6 +1,7 @@
 > **Content Intelligence** is a Drupal module by [DXPR](https://dxpr.com) that
-> provides CLI and API access to Drupal entity data, making site content available
-> to AI coding assistants and automation pipelines. By [DXPR](https://dxpr.com).
+> provides CLI and API access to Drupal entity data, making site content
+> available to AI coding assistants and automation pipelines.
+> By [DXPR](https://dxpr.com).
 >
 > [Getting Started](https://dxpr.com/c/marketing-cms) |
 > [Pricing](https://dxpr.com/pricing) |
@@ -30,6 +31,10 @@ drush en content_intel
 Visit `/admin/config/content/content-intel` to enable/disable plugins.
 
 ## Drush Commands
+
+On Drupal 12 use Drupal's own console instead, because Drush 15 does not load
+the commands of modules. The commands, aliases and options are the same:
+`vendor/bin/dr ci:types`.
 
 ### Discovery Commands
 
@@ -167,7 +172,7 @@ $plugins = $collector->getPlugins();
 
 ## Requirements
 
-- Drupal 10.3+ or 11.x
+- Drupal 10.3+, 11.x or 12.x
 - PHP 8.1+
 
 ## Optional Integrations

@@ -69,7 +69,7 @@ final class WordCountPlugin extends ContentIntelPluginBase {
         }
       }
 
-      $field_text = trim($field_text);
+      $field_text = trim($field_text, " \n\r\t\v\0");
       if (empty($field_text)) {
         continue;
       }
