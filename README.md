@@ -31,6 +31,10 @@ Visit `/admin/config/content/content-intel` to enable/disable plugins.
 
 ## Drush Commands
 
+On Drupal 12 use Drupal's own console instead, because Drush 15 does not load
+the commands of modules. The commands, aliases and options are the same:
+`vendor/bin/dr ci:types`.
+
 ### Discovery Commands
 
 ```bash
@@ -167,7 +171,7 @@ $plugins = $collector->getPlugins();
 
 ## Requirements
 
-- Drupal 10.3+ or 11.x
+- Drupal 10.3+, 11.x or 12.x
 - PHP 8.1+
 
 ## Optional Integrations

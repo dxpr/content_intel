@@ -50,7 +50,7 @@ Enable the module:
 drush en content_intel_example
 ```
 
-Test with Drush:
+Test with Drush (on Drupal 12 use `vendor/bin/dr` instead of `drush`):
 
 ```bash
 # List available plugins (should include word_count and entity_age)

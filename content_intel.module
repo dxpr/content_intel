@@ -27,6 +27,7 @@ function content_intel_help(string $route_name): string {
     $output .= '<li><code>drush ci:entity [entity_type] [id]</code> - Get full intel for an entity</li>';
     $output .= '<li><code>drush ci:batch [entity_type]</code> - Batch collect intel for entities</li>';
     $output .= '</ul>';
+    $output .= '<p>On Drupal 12 run the same commands with <code>vendor/bin/dr</code> instead of <code>drush</code>.</p>';
     return $output;
   }
   return '';
